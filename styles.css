@@ -1,0 +1,244 @@
+* ::-webkit-scrollbar{
+    margin: 0;
+    padding: 0;
+    display: none;
+}
+
+html,body {
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+}
+
+body {
+    background-color: rgba(0, 0, 0, 0.801);
+    display: flex;
+    flex-direction: column;
+    
+}
+
+main {
+    flex: 1;
+}
+
+/*
+.navbar {
+  background-color: #2c2c2c;
+  padding: 15px 30px;
+}
+
+.navbar-nav {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+    padding-right: 90px;
+    justify-content: flex-end;
+}
+
+.navbar-brand {
+  color: #00bfff; 
+  font-weight: bold;
+  font-size: 24px;
+    text-decoration: none;
+}
+
+.navbar-brand:hover {
+  color: #66cfff; 
+    text-decoration: none;
+}
+
+.nav-link {
+  color: #ffffff;
+  font-size: 18px;
+  margin-right: 20px;
+  transition: color 0.3s ease;
+    text-decoration: none;
+}
+
+.nav-link:hover {
+  color: #ffcc00; 
+  text-decoration: none;
+}
+
+.nav-link.active {
+  color: white; 
+  font-weight: bold;
+    text-decoration: none;
+}
+
+*/
+
+
+.container {
+  display: flex;
+  align-items: center; 
+  justify-content: flex-start;
+  gap: 40px;
+  background-color: #2d2d2d;
+  color: #ffffff;
+}
+
+.profile-image {
+  width: 34rem; 
+  height: auto;
+  border-radius: 10px;
+  object-fit: cover;
+  flex-shrink: 0; 
+}  
+
+.text h1 {
+  font-size: clamp(2rem, 5vw, 3rem);
+  margin-bottom: 10px;
+}
+
+.text h2 {
+  font-size: clamp(1.5rem, 4vw, 2.5rem);
+  margin-bottom: 20px;
+}
+
+.name {
+  color: teal;
+  font-family: 'Dancing Script', cursive;
+  font-size: 55px;
+}
+
+.developer {
+  color: dodgerblue;
+  font-weight: bold;
+}
+
+.info {
+    font-size: 18px;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.btn-primary {
+  background-color: #ff6600;
+  color: #ffffff;
+  font-size: 1.4rem;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+
+
+.bottom-containers {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  justify-content: space-between;
+  font-size: 1.2rem;
+  text-align: center;
+  gap: 20px;
+  padding: 40px;
+  background-color: #2c2c2c; 
+  color: #ffffff;
+}
+
+.box {
+  flex: 1 1 300px;
+  margin: 10px;
+  background-color: #3a3a3a;
+  padding: 5px;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.3);
+  transition: transform 0.3s ease;
+} 
+
+.box img {
+    width: 100%;
+    height: auto;
+}
+
+.box a img:hover {
+    transform: scale(1.05);
+    transition: transform 0.3s ease;
+}
+
+.box:hover {
+  transform: translateY(-5px);
+  background-color: #444;
+}
+
+@media (max-width: 768px) {
+  .container {
+    flex-direction: column;
+    text-align: center;
+    padding: 20px;
+  }
+
+  .profile-image {
+    width: 100%;
+    max-width: 300px;
+    margin-bottom: 20px;
+  }
+
+  .bottom-containers {
+    flex-direction: column;
+  }
+}
+
+#contact-form {
+  display: none;
+}
+
+.contact-section {
+  background-color: #2c2c2c;
+  color: #fff;
+  padding: 40px;
+  border-radius: 10px;
+  max-width: 700px;
+  margin: 60px auto;
+}
+
+.contact-section h2 {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+  font-family: 'Dancing Script', cursive;
+  color: dodgerblue;
+}
+
+.contact-section p {
+  font-size: 1.1rem;
+  margin-bottom: 30px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 20px;
+  border: none;
+  border-radius: 5px;
+  font-size: 1rem;
+  background-color: #3a3a3a;
+  color: #fff;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  outline: none;
+  box-shadow: 0 0 10px #00bfff;
+  transition: box-shadow 0.3s ease;
+}
+
+.contact-form button {
+  background-color: #ff6600;
+  padding: 10px 20px;
+  font-size: 1.2rem;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.contact-form button:hover {
+  background-color: #ff8533;
+}
+
+
+

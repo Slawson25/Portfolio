@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Acme&family=Allura&family=Dancing+Script:wght@400..700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <title>Shawn's Portfolio</title>
+</head>
+<body>
+
+<!--<nav class="navbar">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#">Click & Code</a>
+    
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="#">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">Projects</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">About</a>
+        </li>
+       </ul>
+    </div>
+  </div>
+</nav> -->
+<div class="container">
+    <img src="images/sl portfolio.png" alt="Shawn Lawson" class="profile-image">
+        <div class="text">
+    <h1>Hello, my name is <span class="name">Shawn Lawson</span></h1>
+    <h2>I am a Front- <span class="developer">End Web Designer</span></h2>
+    <p class="info">I am passionate and detail-driven web developer with hands-on experience in HTML, CSS, and JavaScript, currently expanding my toolkit by diving into PHP. With an eye for both technical precision and creative flair, I bring immersive ideas to life—whether crafting responsive interfaces or building projects that sparkle with personality. Always curious and conscientious, I strive to combine clean code with thoughtful design to create digital experiences that resonate.</p>
+
+    <button onclick="window.location.href='contact.html'" class="btn-primary btn-lg">Let's Talk</button> 
+  </div>
+</div>
+
+<div id="contact-form" style="display: none;">
+  <form action="php/send-message.php" method="POST" class="contact-form">
+  <input type="text" name="name" placeholder="Your Name" required>
+  <input type="email" name="email" placeholder="Your Email" required>
+  <textarea name="message" placeholder="Your Message" required></textarea>
+  <button type="submit">Send Message</button>
+</form>
+</div>
+
+    <section class="content-boxes">
+        <div class="bottom-containers">
+  <div class="box">
+    <a href="#">
+        <img src="images/Web-Development.jpg" alt="web development image">
+    </a>
+    <h3>Services</h3>
+    <p>Web development, branding, creative coding...</p>
+  </div>
+  <div class="box">
+    <a href="portfolio-project/project.html">
+        <img src="images/WDP.png" alt="web design image">
+    </a>
+    <h3>Projects</h3>
+    <p>View my latest builds and prototypes.</p>
+  </div>
+  </div>
+    </section>
+
+
+
+<script src="scripts.js"></script>
+</body>
+</html>

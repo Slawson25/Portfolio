@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Acme&family=Allura&family=Dancing+Script:wght@400..700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <title>Shawn's Portfolio</title>
+</head>
+<body>
+    <section id="contact" class="contact-section">
+  <h2>Let’s Connect</h2>
+  <p>I’d love to hear about your ideas, projects, or simply say hello.</p>
+
+  <form action="php/send-message.php" method="POST" class="contact-form">
+    <label for="name">Your Name</label>
+    <input type="text" name="name" id="name" required>
+
+    <label for="email">Your Email</label>
+    <input type="email" name="email" id="email" required>
+
+    <label for="message">Your Message</label>
+    <textarea name="message" id="message" rows="5" required></textarea>
+
+    <button type="submit" class="btn-primary">Send Message</button>
+  </form>
+</section>
+
+    
+</body>
+</html>
